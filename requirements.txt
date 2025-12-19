@@ -1,0 +1,16 @@
+google-generativeai
+torch>=2.0.0
+torchvision
+transformers>=4.30.0
+diffusers>=0.20.0
+accelerate>=0.20.0
+sentence-transformers>=2.2.0
+faiss-cpu
+gradio>=3.50.0
+pandas
+Pillow
+numpy
+scikit-learn
+ftfy
+regex
+tqdm
